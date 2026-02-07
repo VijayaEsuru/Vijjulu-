@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 💖</title>
+  <style>
+    body{
+      margin:0;
+      font-family:'Segoe UI',sans-serif;
+      background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow-x:hidden;
+      color:#333;
+    }
+    .page{display:none;width:100%;justify-content:center;align-items:center;padding:20px}
+    .page.active{display:flex}
+    .card{
+      background:#fff;
+      padding:30px 25px;
+      border-radius:20px;
+      max-width:460px;
+      width:100%;
+      text-align:center;
+      box-shadow:0 10px 30px rgba(0,0,0,.2);
+      animation:fadeIn 1.5s ease;
+      position:relative;z-index:2
+    }
+    h1{color:#ff4d6d;margin-bottom:10px}
+    p{font-size:16px;line-height:1.6;margin:8px 0}
+    .photos{display:flex;gap:15px;justify-content:center;margin:18px 0}
+    .photos img{
+      width:120px;height:150px;object-fit:cover;border-radius:15px;
+      box-shadow:0 6px 18px rgba(0,0,0,.2)
+    }
+    button{
+      margin-top:20px;padding:12px 24px;border:none;border-radius:25px;
+      background:#ff4d6d;color:#fff;font-size:16px;cursor:pointer;transition:.3s
+    }
+    button:hover{background:#e63956;transform:scale(1.05)}
+    .letter{text-align:left;font-size:16px;line-height:1.9;white-space:pre-line}
+    .signature{margin-top:25px;text-align:right;font-weight:bold;color:#ff4d6d}
+    .heart{
+      position:fixed;bottom:-20px;color:#ff4d6d;font-size:16px;
+      animation:floatUp 6s infinite ease-in;opacity:.7;z-index:1
+    }
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes floatUp{0%{transform:translateY(0);opacity:0}10%{opacity:.7}100%{transform:translateY(-110vh);opacity:0}}
+  </style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <div class="card">
+    <h1>🎉 Happy Birthday to My Special One 🎉</h1>
+    <p>Today is special because <strong>you</strong> exist in this world.</p>
+    <p>Distance may keep us apart, but it can never change what I feel.</p>
+
+    <div class="photos">
+      <img src="c:\Users\LALLI\Downloads\pic1.jpg.jpeg" alt="Photo 1">
+      <img src="c:\Users\LALLI\Downloads\pic2.jpg.jpeg" alt="Photo 2">
+      <img src="c:\Users\LALLI\Downloads\pic3.jpg.jpeg" alt="Photo 3">
+    </div>
+
+    <button onclick="goToLetter()">Tap for something special 💝</button>
+  </div>
+</div>
+
+<!-- PAGE 2 : LETTER -->
+<div class="page" id="page2">
+  <div class="card">
+    <h1>💌 For You 💌</h1>
+
+    <!-- SONG (place song.mp3 in the same folder) -->
+    <audio id="bgSong" loop preload="auto">
+      <source src="c:\Users\LALLI\Downloads\song.mp3.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="letter">
+      My Heart 🤍🌙,
+
+Happy Birthday to the man who feels like home to my soul 🎂✨
+Even oceans apart 🌊🌍, you live in every beat of my heart 💓—in my smiles 😊, my tears 😢, my dreams 🌙, and my prayers 🤲✨.
+
+There is one moment my heart will never forget 🕰️💫—
+July 3rd, 2023, at 11:17 PM 🌌💖.
+That was the moment our souls found each other. I didn’t know then how important you would become to me, but today I know… that time changed everything. That date isn’t just a memory—it’s the beginning of us 🤍🔐.
+
+You came into my life so gently, yet changed it so completely 💫. You never shout, never hurt, never make me feel small 🚫💔. Instead, you hold me with patience 🤍, guide me with love 🧭💞, and protect my heart in ways I didn’t even know I needed 🥹🫶. When the world feels heavy, you become my calm 🌿✨—just by saying, “I’m here.”
+
+I love you for the way you understand my silence 🤍💭, for the way you believe in me when I’m tired of believing in myself 🌱💪, and for the way you stand beside me—even from miles away 📱🌌. Distance may test us, but it can never touch what we have 💖🔐.
+
+Every night, I look at the same moon you might be looking at 🌕✨ and smile, knowing my heart has found its place—in you. Loving you is no longer a choice; it’s a feeling that lives in me, breathes in me, and grows every single day 🌹💫.
+
+On your birthday, I wish I could whisper all of this into your ears 🤍👂, hold your hands 🤝💞, and rest my head on your shoulder 🥰. Until that moment comes, please remember this—no matter the distance, no matter the time, my heart is yours… today, tomorrow, and always 🔐❤️♾️.
+
+Happy Birthday, my love 🎂🎉💖
+May this year wrap you in happiness 🌈✨, success 🌟, peace 🕊️, and all the love you give so selflessly to me 🤍.
+I love you more than words, more than distance, more than forever 🥰💞
+
+Yours—completely, endlessly, and forever 🤍💍🌙
+    </div>
+
+    <div class="signature">
+      With love,
+      <br>Lots of love 💖
+    </div>
+  </div>
+</div>
+
+<!-- Floating hearts -->
+<div class="heart" style="left:10%;animation-delay:0s">❤️</div>
+<div class="heart" style="left:25%;animation-delay:2s">💖</div>
+<div class="heart" style="left:40%;animation-delay:4s">💗</div>
+<div class="heart" style="left:60%;animation-delay:1s">❤️</div>
+<div class="heart" style="left:75%;animation-delay:3s">💖</div>
+<div class="heart" style="left:90%;animation-delay:5s">💗</div>
+
+<script>
+  function goToLetter(){
+    document.getElementById('page1').classList.remove('active');
+    document.getElementById('page2').classList.add('active');
+    document.getElementById('bgSong').play();
+  }
+</script>
+
+</body>
+</html>
